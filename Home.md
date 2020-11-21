@@ -6,8 +6,9 @@
 
 ****Curso:**** 2020/2021
 
-
 # Contenidos de la Wiki del Buscaminas: 
+
+![](https://github.com/arodriguezp28/3-Base-Buscaminas-Github/blob/master/src/Imagenes/BuscaminasCompleto.PNG)
 
 ***
   * [Manual de usuario👤](https://github.com/arodriguezp28/3-Base-Buscaminas-Github/wiki/Manual-de-Usuario)
