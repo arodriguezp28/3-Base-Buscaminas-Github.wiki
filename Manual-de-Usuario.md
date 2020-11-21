@@ -2,6 +2,6 @@
 
 ***
 
-## En esta Página se explica el uso del buscaminas.
+### En esta Página se explica el uso del buscaminas.
 
 **Esta es una captura del Buscaminas**
