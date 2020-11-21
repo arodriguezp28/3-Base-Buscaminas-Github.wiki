@@ -10,7 +10,7 @@
 # Contenidos de la Wiki del Buscaminas: 
 
 ***
-  * Manual de usuario
+  * [Manual de usuario](https://github.com/arodriguezp28/3-Base-Buscaminas-Github/wiki/Manual-de-Usuario)
   * Manual de instalación
   * Mejoras propuestas
   * Página web del autor
